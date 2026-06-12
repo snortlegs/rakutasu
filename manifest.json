@@ -1,0 +1,16 @@
+{
+  "name": "ラクタス — がんばらないタスク管理",
+  "short_name": "ラクタス",
+  "description": "話すだけ・書くだけ。期限もカテゴリも自動でつくタスク管理アプリ",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fef7ee",
+  "theme_color": "#ff8a3d",
+  "lang": "ja",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
